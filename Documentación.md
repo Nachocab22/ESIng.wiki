@@ -67,13 +67,13 @@ No Funcionales:
 
 ## Casos de Uso
 ### Cliente: 
-[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Cliente.png]]
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Cliente.jpg]]
 
 ### Empleado:
-[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Empleado.png]]
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Empleado.jpg]]
 
 ### Encargado de comunicaciones:
-[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Comunicaciones.png]]
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Comunicaciones.jpg]]
 
 ### Administrativo:
 [[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Administrativo.jpg]]
