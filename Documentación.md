@@ -84,4 +84,4 @@ No Funcionales:
 
 # Bocetos de interfaz
 
-[[https://github.com/Nachocab22/ESIng/blob/main/docs/Bocetos%20de%20interfaz.pdf]]
+[Bocetos](https://github.com/Nachocab22/ESIng/blob/main/docs/Bocetos%20de%20interfaz.pdf)
