@@ -66,11 +66,18 @@ No Funcionales:
 * **Gestión de Anuncios:** permite a los encargados de comunicaciones gestionar las diferentes noticias y ofertas que se publican en el tablón de anuncios, así como, permite al resto de los usuarios visualizar estos anuncios. Los casos considerados son, Agregar anuncio, Actualizar anuncio, Mostrar anuncio, Buscar anuncio y Eliminar anuncio. (Nota: al ser publicadas y tratadas de la misma forma se consideran noticias y ofertas como “anuncios”)
 
 ## Casos de Uso
-* Cliente: [[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Cliente.png]]
-* Empleado:
-* Encargado de comunicaciones:
-* Administrativo:
+### Cliente: 
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Cliente.png]]
+
+### Empleado:
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Empleado.png]]
+
+### Encargado de comunicaciones:
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Comunicaciones.png]]
+
+### Administrativo:
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Administrativo.png]]
+
 
 # Modelo Conceptual de Datos
-
-![MCD](https://imgur.com/a/wNDiodM)
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCD.jpg]]
