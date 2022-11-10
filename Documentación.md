@@ -76,7 +76,7 @@ No Funcionales:
 [[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Comunicaciones.png]]
 
 ### Administrativo:
-[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Administrativo.png]]
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCU_Administrativo.jpg]]
 
 
 # Modelo Conceptual de Datos
