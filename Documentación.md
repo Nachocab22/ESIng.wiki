@@ -28,4 +28,4 @@ No Funcionales:
 
 # Modelo Conceptual de Datos
 
-![](https://imgur.com/a/wNDiodM)
+![MCD](https://imgur.com/a/wNDiodM)
