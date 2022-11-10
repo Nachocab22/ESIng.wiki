@@ -81,3 +81,7 @@ No Funcionales:
 
 # Modelo Conceptual de Datos
 [[https://github.com/Nachocab22/ESIng/blob/main/docs/img/MCD.jpg]]
+
+# Bocetos de interfaz
+
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/Bocetos%20de%20interfaz.pdf]]
