@@ -88,3 +88,9 @@ No Funcionales:
 
 # Esquema resultante de la base de datos
 [[https://github.com/Nachocab22/ESIng/blob/main/docs/Esquema_base_de_datos.png]]
+
+# Instrucciones de despliegue de la aplicación
+- Descargar la aplicación
+- Ejecutar el archivo ESIin.jar
+- Abrir en el navegador localhost:8000
+- Inicie sesión con alguno de los usuarios o registre uno nuevo
