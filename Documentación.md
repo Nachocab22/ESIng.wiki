@@ -91,6 +91,6 @@ No Funcionales:
 
 # Instrucciones de despliegue de la aplicación
 - Descargar la aplicación
-- Ejecutar el archivo ESIin.jar
-- Abrir en el navegador localhost:8000
-- Inicie sesión con alguno de los usuarios o registre uno nuevo
+- Ejecutar el archivo ESIng.jar
+- Abrir en el navegador "localhost:8000"
+- Iniciar sesión con alguno de los usuarios o registrarse con uno nuevo
