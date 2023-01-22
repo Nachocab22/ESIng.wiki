@@ -85,3 +85,6 @@ No Funcionales:
 # Bocetos de interfaz
 
 [Bocetos](https://github.com/Nachocab22/ESIng/blob/main/docs/Bocetos%20de%20interfaz.pdf)
+
+# Esquema resultante de la base de datos
+[[https://github.com/Nachocab22/ESIng/blob/main/docs/Esquema_base_de_datos.png]]
